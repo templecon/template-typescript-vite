@@ -6,3 +6,9 @@ minimumReleaseAgeExclude:
   - "@concertypin/*"
 # Preserve the publishing trust level across releases.
 trustPolicy: no-downgrade
+# Held back on purpose; `pnpm up --latest` skips these.
+update:
+  ignoreDeps:
+    # vite-plugin-dts emits declarations through the TypeScript compiler API,
+    # which TypeScript 7 does not ship.
+    - typescript
