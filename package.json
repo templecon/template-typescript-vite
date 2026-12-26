@@ -29,6 +29,7 @@
         "build": "vite build",
         "format": "oxfmt --write .",
         "format:check": "oxfmt --check .",
+        "lint:canary": "node scripts/lint-canary.ts",
         "lint:check": "oxlint .",
         "lint": "oxlint . --fix",
         "postinstall": "pnpm exec simple-git-hooks",
